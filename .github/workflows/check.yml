@@ -1,5 +1,8 @@
 name: check
-on: [push, pull_request]
+on:
+  push:
+    branches-ignore: [main] # deploy.yml runs the same check there
+  pull_request:
 jobs:
   reapack-index:
     runs-on: ubuntu-latest
