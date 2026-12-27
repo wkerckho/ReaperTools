@@ -1,2 +1,69 @@
 <?xml version="1.0" encoding="utf-8"?>
-<index version="1" name="Achpoot Audio - ReaperTools"/>
+<index version="1" name="Achpoot Audio - ReaperTools" commit="d0d71159ffd98b91ee80c08b55162713945c5870">
+  <category name="DI Quantize">
+    <reapack name="DI Quantize.lua" type="script" desc="DI Quantize: tighten guitar and bass DIs without time stretching">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel0 \b \fs36 DI Quantize\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Quantizes guitar and bass DI recordings by slip editing, with crossfades and a phase-aligned sustain loop. No time stretching.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 1.\tx360\tab Set the project tempo. The DI must have been recorded to it.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 2.\tx360\tab Select the DI item(s).\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 3.\tx360\tab Optional: run {\b Detect transients} and {\b Preview} to review the moves.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 4.\tx360\tab Run {\b Apply}. One undo step restores the original.\sa180\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 The control window needs {\b ReaImGui} (in the ReaTeam Extensions repository). The other actions need no extensions.\par}
+}
+]]></description>
+        <link rel="website" href="https://github.com/wkerckho/ReaperTools/tree/main/DI%20Quantize">Documentation</link>
+      </metadata>
+      <version name="1.0.0" author="Wannes Kerckhove" time="2026-12-27T15:52:58Z">
+        <changelog><![CDATA[First public release.]]></changelog>
+        <source main="main" file="DI Quantize - Add marker at cursor.lua">https://github.com/wkerckho/ReaperTools/raw/d0d71159ffd98b91ee80c08b55162713945c5870/DI%20Quantize/DI%20Quantize%20-%20Add%20marker%20at%20cursor.lua</source>
+        <source main="main" file="DI Quantize - Apply.lua">https://github.com/wkerckho/ReaperTools/raw/d0d71159ffd98b91ee80c08b55162713945c5870/DI%20Quantize/DI%20Quantize%20-%20Apply.lua</source>
+        <source main="main" file="DI Quantize - Detect transients.lua">https://github.com/wkerckho/ReaperTools/raw/d0d71159ffd98b91ee80c08b55162713945c5870/DI%20Quantize/DI%20Quantize%20-%20Detect%20transients.lua</source>
+        <source main="main" file="DI Quantize - Preview.lua">https://github.com/wkerckho/ReaperTools/raw/d0d71159ffd98b91ee80c08b55162713945c5870/DI%20Quantize/DI%20Quantize%20-%20Preview.lua</source>
+        <source main="main" file="DI Quantize - Window.lua">https://github.com/wkerckho/ReaperTools/raw/d0d71159ffd98b91ee80c08b55162713945c5870/DI%20Quantize/DI%20Quantize%20-%20Window.lua</source>
+        <source file="DIQ_core.lua">https://github.com/wkerckho/ReaperTools/raw/d0d71159ffd98b91ee80c08b55162713945c5870/DI%20Quantize/DIQ_core.lua</source>
+        <source file="diq/actions.lua">https://github.com/wkerckho/ReaperTools/raw/d0d71159ffd98b91ee80c08b55162713945c5870/DI%20Quantize/diq/actions.lua</source>
+        <source file="diq/detect.lua">https://github.com/wkerckho/ReaperTools/raw/d0d71159ffd98b91ee80c08b55162713945c5870/DI%20Quantize/diq/detect.lua</source>
+        <source file="diq/edit.lua">https://github.com/wkerckho/ReaperTools/raw/d0d71159ffd98b91ee80c08b55162713945c5870/DI%20Quantize/diq/edit.lua</source>
+        <source file="diq/fill.lua">https://github.com/wkerckho/ReaperTools/raw/d0d71159ffd98b91ee80c08b55162713945c5870/DI%20Quantize/diq/fill.lua</source>
+        <source file="diq/markers.lua">https://github.com/wkerckho/ReaperTools/raw/d0d71159ffd98b91ee80c08b55162713945c5870/DI%20Quantize/diq/markers.lua</source>
+        <source file="diq/timing.lua">https://github.com/wkerckho/ReaperTools/raw/d0d71159ffd98b91ee80c08b55162713945c5870/DI%20Quantize/diq/timing.lua</source>
+        <source file="diq/ui.lua">https://github.com/wkerckho/ReaperTools/raw/d0d71159ffd98b91ee80c08b55162713945c5870/DI%20Quantize/diq/ui.lua</source>
+      </version>
+    </reapack>
+  </category>
+  <metadata>
+    <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel0 \b \fs36 ReaperTools\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Scripts for {\field{\*\fldinst{HYPERLINK "https://www.reaper.fm/"}}{\fldrslt{\ul
+REAPER
+}}}
+.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 | Package | What it does | |---|---| | {\field{\*\fldinst{HYPERLINK "https://github.com/wkerckho/ReaperTools/tree/main/DI%20Quantize"}}{\fldrslt{\ul
+DI Quantize
+}}}
+ | Tightens guitar and bass DIs by slip editing, without time stretching |\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 Install with ReaPack\par}
+{\pard \ql \f0 \sa180 \li360 \fi-360 1.\tx360\tab Install {\field{\*\fldinst{HYPERLINK "https://reapack.com/"}}{\fldrslt{\ul
+ReaPack
+}}}
+ and restart REAPER.\par}
+{\pard \ql \f0 \sa180 \li360 \fi-360 2.\tx360\tab {\b Extensions > ReaPack > Import repositories}, and paste:\par}
+{\pard \ql \f0 \sa180 \li360 \fi0 \f1 https://github.com/wkerckho/ReaperTools/raw/main/index.xml\par}
+{\pard \ql \f0 \sa180 \li360 \fi-360 3.\tx360\tab {\b Extensions > ReaPack > Browse packages}, then install the scripts you want.\sa180\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 License\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 {\field{\*\fldinst{HYPERLINK "https://github.com/wkerckho/ReaperTools/blob/main/LICENSE"}}{\fldrslt{\ul
+MIT
+}}}
+\par}
+}
+]]></description>
+  </metadata>
+</index>
