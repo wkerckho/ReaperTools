@@ -1,0 +1,29 @@
+-- @description DI Quantize: tighten guitar and bass DIs without time stretching
+-- @author Wannes Kerckhove
+-- @version 1.0.0
+-- @changelog First public release.
+-- @link Documentation https://github.com/wkerckho/ReaperTools/tree/main/DI%20Quantize
+-- @about
+--   # DI Quantize
+--
+--   Quantizes guitar and bass DI recordings by slip editing, with crossfades and a
+--   phase-aligned sustain loop. No time stretching.
+--
+--   1. Set the project tempo. The DI must have been recorded to it.
+--   2. Select the DI item(s).
+--   3. Optional: run **Detect transients** and **Preview** to review the moves.
+--   4. Run **Apply**. One undo step restores the original.
+--
+--   The control window needs **ReaImGui** (in the ReaTeam Extensions repository).
+--   The other actions need no extensions.
+-- @metapackage
+-- @provides
+--   [main] DI Quantize - Add marker at cursor.lua
+--   [main] DI Quantize - Apply.lua
+--   [main] DI Quantize - Detect transients.lua
+--   [main] DI Quantize - Preview.lua
+--   [main] DI Quantize - Window.lua
+--   [nomain] DIQ_core.lua
+--   [nomain] diq/*.lua
+
+-- This file only describes the ReaPack package; it is not installed and does nothing.

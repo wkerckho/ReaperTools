@@ -1,0 +1,4 @@
+peaks/
+*.reapeaks
+# rendered previews stay local
+*quantized preview.wav
